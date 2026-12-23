@@ -679,6 +679,11 @@
       min-height: 220px;
     }
     .qr-box svg { opacity: .45; }
+    .qr-box img {
+      width: min(200px, 72%);
+      height: auto;
+      border-radius: 12px;
+    }
     .qr-card p {
       margin: 16px 0 0;
       font-size: 13px;
@@ -1030,13 +1035,9 @@
             <span>Scanner pour télécharger</span>
           </div>
           <div class="qr-box">
-            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M4 7V5a1 1 0 0 1 1-1h2M17 4h2a1 1 0 0 1 1 1v2M20 17v2a1 1 0 0 1-1 1h-2M7 20H5a1 1 0 0 1-1-1v-2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
-              <path d="M8 8h2v2H8V8Zm6 0h2v2h-2V8ZM8 14h2v2H8v-2Zm5 0h1v1h-1v-1Zm2 2h1v1h-1v-1Zm-2-2h1v1h-1v-1Zm2 0h1v1h-1v-1Zm0-2h1v1h-1v-1Z" fill="currentColor"/>
-            </svg>
-            <span>QR Code</span>
+            <img src="qr.png" alt="QR code vers https://qode-web.netlify.app" width="600" height="600">
           </div>
-          <p>Le QR code sera généré avec l'adresse finale de cette page.</p>
+          <p>Scannez ce code avec votre téléphone pour ouvrir la page de téléchargement.</p>
           <div class="qr-note">
             <svg width="13" height="13" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 8v5l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.8"/></svg>
             Prêt en quelques secondes
